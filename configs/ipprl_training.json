@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "lr": 0.0003,
+  "epochs": 2,
+  "steps_per_epoch": 300,
+  "freeze_early": true,
+  "weights": {
+    "id": 1.0,
+    "triplet": 1.0,
+    "pred": 0.5,
+    "sigreg": 0.01,
+    "orth": 0.1,
+    "app": 0.2,
+    "variance": 0.1
+  }
+}
