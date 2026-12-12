@@ -1,0 +1,27 @@
+{
+  "experiment": "Model B - Predictive JEPA-ReID",
+  "initialization": "E:\\CSE_465_PROJECT\\checkpoints\\baseline\\resnet50_gpu_best_checkpoint.pth",
+  "checkpoint": "E:\\CSE_465_PROJECT\\checkpoints\\predictive\\model_b_jepa_best.pth",
+  "training_protocol": "Market-1501 identity-disjoint development training split",
+  "evaluation_protocol": "Market-1501 development validation; same-ID same-camera gallery exclusion",
+  "best_epoch": 15,
+  "objective": "L_pred + L_ID + L_tri",
+  "loss_weights": {
+    "predictive": 1.0,
+    "identity": 1.0,
+    "triplet": 1.0
+  },
+  "metrics": {
+    "rank1": 0.9473684210526315,
+    "rank5": 0.9868421052631579,
+    "rank10": 1.0,
+    "mAP": 0.9027533810178077,
+    "num_queries": 76,
+    "num_gallery": 1146
+  },
+  "limitations": [
+    "Development validation only; not official Market-1501 test evaluation.",
+    "Model B excludes SIGReg and identity-appearance separation by design.",
+    "Predictive pairs are same-identity image observations; cross-camera pairing is preferred when available."
+  ]
+}

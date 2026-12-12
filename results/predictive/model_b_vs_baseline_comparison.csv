@@ -1,0 +1,3 @@
+model,rank1,rank5,rank10,mAP,num_queries,num_gallery,rank1_delta_vs_baseline,mAP_delta_vs_baseline
+ResNet50 supervised baseline,0.9605262875556946,1.0,1.0,0.8845556250793499,,,0.0,0.0
+Model B - Predictive JEPA-ReID,0.9473684210526315,0.9868421052631579,1.0,0.9027533810178077,76.0,1146.0,-0.013157866503063054,0.018197755938457738

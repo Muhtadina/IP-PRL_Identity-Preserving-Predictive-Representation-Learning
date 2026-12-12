@@ -1,0 +1,33 @@
+{
+  "model": "Model C - Predictive JEPA-ReID + SIGReg",
+  "objective": "L_pred + L_ID + L_tri + eta*L_SIGReg(Z_identity)",
+  "seed": 42,
+  "P": 4,
+  "K": 2,
+  "batch_size": 8,
+  "max_epochs": 30,
+  "early_stopping_patience": 8,
+  "learning_rate": 1e-05,
+  "weight_decay": 0.0005,
+  "triplet_margin": 0.3,
+  "loss_weights": {
+    "predictive": 1.0,
+    "identity": 1.0,
+    "triplet": 1.0,
+    "sigreg": 0.05
+  },
+  "sigreg": {
+    "num_slices": 1024,
+    "num_t": 17,
+    "t_min": -5.0,
+    "t_max": 5.0,
+    "statistic": "Epps-Pulley characteristic-function test"
+  },
+  "input_size": [
+    256,
+    128
+  ],
+  "validation_protocol": "Market-1501 development validation; same-ID same-camera gallery exclusion",
+  "baseline_checkpoint": "E:\\CSE_465_PROJECT\\checkpoints\\baseline\\resnet50_gpu_best_checkpoint.pth",
+  "model_b_initial_checkpoint": "E:\\CSE_465_PROJECT\\checkpoints\\predictive\\model_b_jepa_best.pth"
+}

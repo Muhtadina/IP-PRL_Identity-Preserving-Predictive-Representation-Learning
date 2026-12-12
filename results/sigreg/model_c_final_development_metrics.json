@@ -1,0 +1,35 @@
+{
+  "experiment": "Model C - Predictive JEPA-ReID + SIGReg",
+  "initialization": "E:\\CSE_465_PROJECT\\checkpoints\\predictive\\model_b_jepa_best.pth",
+  "checkpoint": "E:\\CSE_465_PROJECT\\checkpoints\\sigreg\\model_c_sigreg_best.pth",
+  "training_protocol": "Market-1501 identity-disjoint development training split",
+  "evaluation_protocol": "Market-1501 development validation; same-ID same-camera gallery exclusion",
+  "best_epoch": 1,
+  "objective": "L_pred + L_ID + L_tri + eta*L_SIGReg(Z_identity)",
+  "loss_weights": {
+    "predictive": 1.0,
+    "identity": 1.0,
+    "triplet": 1.0,
+    "sigreg": 0.05
+  },
+  "sigreg_config": {
+    "num_slices": 1024,
+    "num_t": 17,
+    "t_min": -5.0,
+    "t_max": 5.0,
+    "statistic": "Epps-Pulley characteristic-function test"
+  },
+  "metrics": {
+    "rank1": 0.9605263157894737,
+    "rank5": 0.9868421052631579,
+    "rank10": 0.9868421052631579,
+    "mAP": 0.8654976331652937,
+    "num_queries": 76,
+    "num_gallery": 1146
+  },
+  "limitations": [
+    "Development validation only; not official Market-1501 test evaluation.",
+    "Model C adds SIGReg to Model B; appearance separation remains excluded by design.",
+    "Predictive pairs are same-identity image observations; cross-camera pairing is preferred when available."
+  ]
+}

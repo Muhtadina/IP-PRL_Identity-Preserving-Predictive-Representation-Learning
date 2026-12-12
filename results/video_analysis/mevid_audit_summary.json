@@ -1,0 +1,39 @@
+{
+    "dataset": "MEVID",
+    "audit_date": "2026-12-09",
+    "total_videos": 100,
+    "total_storage_mb": 16332.838647842407,
+    "average_video_size_mb": 163.32838647842408,
+    "smallest_video_size_mb": 69.72215461730957,
+    "largest_video_size_mb": 358.05836296081543,
+    "successfully_opened_videos": 100,
+    "readable_first_frames": 100,
+    "resolution_distribution": {
+        "1920x1080": 44,
+        "1072x1920": 30,
+        "1920x1072": 26
+    },
+    "fps_mean": 30.0,
+    "fps_min": 30.0,
+    "fps_max": 30.0,
+    "frame_count_mean": 9002.33,
+    "duration_mean_minutes": 5.001294444444444,
+    "codec_distribution": {
+        "h264": 100
+    },
+    "temporal_sampling_attempts": 500,
+    "temporal_sampling_successes": 500,
+    "temporal_sampling_failures": 0,
+    "temporal_interval_seconds": 5,
+    "temporal_mean_difference_average": 2.852865596064814,
+    "frame_quality_sample_count": 500,
+    "average_brightness": 114.18094530258861,
+    "average_contrast": 52.65611582178093,
+    "average_sharpness": 1509.5454390430575,
+    "spatial_geometry_videos": 100,
+    "spatial_resolution_matches": 100,
+    "spatial_orientation_distribution": {
+        "Landscape": 70,
+        "Portrait": 30
+    }
+}
