@@ -429,8 +429,7 @@ $$
 Cross-entropy loss encourages discrimination between training identities.
 
 $$
-\mathcal{L}_{id}
-=
+\mathcal{L}_{id}=
 -\frac{1}{B}
 \sum_{i=1}^{B}
 \log p(y_i \mid x_i)
@@ -441,8 +440,7 @@ $$
 The triplet objective encourages smaller distances between same-identity embeddings and larger distances between different-identity embeddings.
 
 $$
-\mathcal{L}_{tri}
-=
+\mathcal{L}_{tri}=
 \frac{1}{B}
 \sum_{i=1}^{B}
 \max(0,d_i^{+}-d_i^{-}+m)
@@ -455,38 +453,25 @@ where $m=0.3$.
 For same-identity image pairs, the predictive objective is:
 
 $$
-\mathcal{L}_{pred}
-=
-\frac{1}{B}
-\sum_{i=1}^{B}
-\left\|
-\hat{p}_i-
-\operatorname{sg}(\hat{z}_i^{+})
-\right\|_2^2
+\mathcal{L}_{\mathrm{pred}} =
+\frac{1}{B}\sum_{i=1}^{B}
+\left\|\hat{p}_i-\mathrm{sg}(\hat{z}_i^{+})\right\|_2^2
 $$
 
-where $\operatorname{sg}$ denotes the stop-gradient operation.
+where $\mathrm{sg}$ denotes the stop-gradient operation.
 
 ### SIGReg-Inspired Loss
 
 Random projections of the identity embeddings are compared with the characteristic function of a standard Gaussian distribution.
 
 $$
-\varphi_{\mathcal{N}}(t)
-=
+\varphi_{\mathcal{N}}(t)=
 e^{-t^2/2}
 $$
 
 The regularization objective is based on the discrepancy:
 
-$$
-\mathcal{L}_{sig}
-\propto
-\sum_{j=1}^{J}
-\int
-\left|
-\hat{\varphi}_j(t)
--
+$$\mathcal{L}_{sig}\propto\sum_{j=1}^{J}\int\left|\hat{\varphi}_j(t)-
 e^{-t^2/2}
 \right|^2
 w(t)\,dt
@@ -499,11 +484,8 @@ The implementation uses 128 random projection directions and 17 numerical integr
 The separation objective penalizes cross-correlation between identity and appearance representations.
 
 $$
-\mathcal{L}_{orth}
-\propto
-\left\|
-\operatorname{Corr}(Z,A)
-\right\|_F^2
+\mathcal{L}_{\mathrm{orth}} \propto
+\left\|\mathrm{Corr}(Z,A)\right\|_F^2
 $$
 
 ### Appearance Classification Loss
@@ -511,18 +493,15 @@ $$
 An auxiliary cross-entropy objective is applied to eligible PRCC samples using the camera-condition proxy labels.
 
 $$
-\mathcal{L}_{app}
-=
-\operatorname{CE}(\hat{y}_{app},y_{app})
+\mathcal{L}_{\mathrm{app}} =
+\mathrm{CE}(\hat{y}_{\mathrm{app}},y_{\mathrm{app}})
 $$
 
 ### Appearance Variance Loss
 
 The variance objective penalizes appearance dimensions whose standard deviations fall below a predefined threshold.
 
-$$
-\mathcal{L}_{var}
-=
+$$ \mathcal{L}_{var} =
 \frac{1}{d_a}
 \sum_{j=1}^{d_a}
 \max(0,\gamma-\sigma_j)
@@ -534,23 +513,7 @@ where $\gamma=0.5$.
 
 The full IP-PRL training objective is:
 
-$$
-\mathcal{L}_{total}
-=
-\mathcal{L}_{id}
-+
-\mathcal{L}_{tri}
-+
-0.5\mathcal{L}_{pred}
-+
-0.1\mathcal{L}_{sig}
-+
-0.1\mathcal{L}_{orth}
-+
-0.2\mathcal{L}_{app}
-+
-0.1\mathcal{L}_{var}
-$$
+$$ \mathcal{L}_{total} = \mathcal{L}_{id} + \mathcal{L}_{tri} + 0.5\mathcal{L}_{pred} + 0.1\mathcal{L}_{sig} + 0.1\mathcal{L}_{orth} + 0.2\mathcal{L}_{app} + 0.1\mathcal{L}_{var} $$
 
 The equations above summarize the conceptual objectives. Implementation-specific normalization and numerical details are provided in the source code and research paper.
 
@@ -913,7 +876,7 @@ IP-PRL/
 │
 ├── README.md
 ├── requirements.txt
-├── .gitignore
+├── .gitattributes
 │
 ├── configs/
 │   ├── ipprl_training.json
@@ -933,7 +896,7 @@ IP-PRL/
 │
 ├── notebooks/
 │   ├── Preprocessing.ipynb
-│   ├── Preprocessing_Multisource.ipynb
+│   ├── Preprocessing_Old.ipynb
 │   ├── Multisource_EDA.ipynb
 │   ├── Shared_Training_Engine.ipynb
 │   ├── Training_Calibration.ipynb
@@ -967,10 +930,14 @@ IP-PRL/
 │
 ├── paper/
 │   ├── IP_PRL_IEEE_Paper.pdf
-│   └── latex/
+│   └── CSE465_Proposal.pdf
+│   └── IP_PRL_Updated_LaTeX_Source.zip
 │
 ├── docs/
 │   └── application/
+│       └── PIPELINE.md
+│       └── RESULTS.md
+│       └── LIMITATIONS.md
 │
 └── datasets/                    # Local only; not tracked by Git
     ├── IMG_SET/
@@ -991,88 +958,90 @@ Large checkpoints, cached embeddings, raw datasets, and local video outputs are 
 
 ---
 
-## Installation
+## Installation 
 
-### 1. Clone the Repository
+### System Requirements
+
+- Python 3.11
+- Windows or a compatible Linux environment
+- NVIDIA CUDA-compatible GPU recommended
+- CUDA 13.0-compatible NVIDIA driver for the specified PyTorch build
+- Git and Git LFS
+
+### Clone the Repository
 
 ```bash
 git clone https://github.com/Muhtadina/IP-PRL_Identity-Preserving-Predictive-Representation-Learning.git
-```
-
-```bash
 cd IP-PRL_Identity-Preserving-Predictive-Representation-Learning
+git lfs pull
 ```
 
-### 2. Create a Virtual Environment
-
-Python 3.11 is recommended.
+### Create a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 3. Activate the Environment
+Activate on Windows:
 
-Windows:
-
-```cmd
+```bash
 .venv\Scripts\activate
 ```
 
-Linux or macOS:
+Activate on Linux/macOS:
 
 ```bash
 source .venv/bin/activate
 ```
 
-### 4. Upgrade pip
+### Install Dependencies
 
 ```bash
 python -m pip install --upgrade pip
-```
-
-### 5. Install PyTorch
-
-Install the appropriate PyTorch and Torchvision versions for your operating system and CUDA environment.
-
-Official installation instructions:
-
-https://pytorch.org/get-started/locally/
-
-The original experiments used a CUDA-enabled PyTorch environment.
-
-### 6. Install Additional Dependencies
-
-```bash
-pip install numpy pandas scipy scikit-learn matplotlib pillow opencv-python ultralytics tqdm jupyter notebook ipykernel
-```
-
-Once the repository requirements file has been prepared, the additional dependencies can alternatively be installed using:
-
-```bash
 pip install -r requirements.txt
 ```
 
-### 7. Verify GPU Availability
+### Verify GPU Availability
 
 ```python
 import torch
 
-print("PyTorch version:", torch.__version__)
+print("PyTorch:", torch.__version__)
+print("CUDA version:", torch.version.cuda)
 print("CUDA available:", torch.cuda.is_available())
 
 if torch.cuda.is_available():
     print("GPU:", torch.cuda.get_device_name(0))
-    print("CUDA version:", torch.version.cuda)
 ```
 
-### 8. Prepare Datasets
+### Launch JupyterLab
+
+```bash
+jupyter lab
+```
+
+### Reference Experimental Environment
+
+| Component | Specification |
+|---|---|
+| Operating System | Windows |
+| Python | 3.11 |
+| GPU | NVIDIA GeForce RTX 3050 Laptop GPU |
+| GPU Memory | 4 GB |
+| PyTorch | 2.14.1+cu130 |
+| Torchvision | 0.29.1+cu130 |
+| CUDA Build | 13.0 |
+| Development Interface | Jupyter Notebook |
+
+The dependency versions in `requirements.txt` reflect the original experimental environment. Users with CPU-only systems, macOS, or different CUDA configurations should install compatible PyTorch and Torchvision builds instead of the pinned CUDA-specific versions.
+
+### Prepare Datasets
 
 Obtain the datasets from their authorized sources and organize them according to the dataset directory structure.
 
 Do not upload restricted or unauthorized dataset copies to GitHub.
 
-### 9. Configure the Project Root
+### Configure the Project Root
 
 The original experiments were conducted on Windows using:
 
@@ -1085,18 +1054,6 @@ ROOT = Path(r"E:\CSE_465_PROJECT")
 Update the project-root configuration in the notebooks to match your local environment.
 
 For portability, notebooks may be configured to derive the project root from their current working directory.
-
-### 10. Launch Jupyter Notebook
-
-```bash
-jupyter notebook
-```
-
-```cmd
-py -3.11 -m notebook
-```
-
-Open the notebooks directory and follow the execution sequence below.
 
 ---
 
@@ -1244,13 +1201,14 @@ Potential research extensions include:
 
 ---
 
-## Ethical Considerations
+## Dataset Licensing, Redistribution and Ethical Use
 ```
-Person re-identification is a sensitive computer vision research area.
-This project is intended for academic investigation using research benchmark datasets.
-The repository does not redistribute raw surveillance footage, individual person crops, or persistent identity databases.
-The experimental results should not be interpreted as evidence that the system is suitable for real-world surveillance deployment.
-Users are responsible for complying with dataset terms, applicable privacy requirements, institutional research policies, and relevant laws.
+IP-PRL was developed as an academic research project for investigating identity-preserving representation learning and cross-domain person re-identification.
+All third-party datasets remain the property of their respective owners and are subject to their original licensing terms, access agreements, and usage restrictions.
+The use of these datasets for academic research does not imply ownership or unrestricted redistribution rights. Redistribution of original datasets, processed samples, derived representations, metadata, video recordings, and trained model checkpoints is subject to the applicable dataset-specific terms and permissions.
+The repository's software license applies to the original project code and does not override third-party dataset licenses.
+Users are responsible for complying with the original dataset agreements, applicable privacy requirements, and ethical research practices when accessing, reproducing, or extending this work.
+This project is intended for academic research and educational purposes, rather than unauthorized surveillance or individual identification.
 ```
 ---
 
