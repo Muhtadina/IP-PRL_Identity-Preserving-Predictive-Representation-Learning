@@ -1,0 +1,4 @@
+Accuracy versus full training FP32 parameter storage. Rank-1 measured on held-out benchmarks without fine-tuning. Inference storage is reported separately.
+Training convergence: rolling 100-step classification accuracy and development macro-mAP at recorded validation checkpoints.
+Held-out Rank-1: CUHK03 new protocol and iLIDS-VID mean over ten official trials, cam1 to cam2.
+Feature diagnostics use development observations only. t-SNE is descriptive, not evidence of statistical independence.

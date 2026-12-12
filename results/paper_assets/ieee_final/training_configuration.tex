@@ -1,0 +1,20 @@
+\begin{tabular}{ll}
+\toprule
+parameter & value \\
+\midrule
+seed & 42 \\
+lr & 0.0003 \\
+epochs & 2 \\
+steps\_per\_epoch & 1550 \\
+freeze\_early & True \\
+weights & \{'id': 1.0, 'triplet': 1.0, 'pred': 0.5, 'sigreg': 0.1, 'orth': 0.1, 'app': 0.2, 'variance': 0.1\} \\
+batch\_size & 32 \\
+p & 16 \\
+k & 2 \\
+warmup\_steps & 1500 \\
+additional\_steps\_per\_model & 3100 \\
+sampler & calibrated\_data.calibrated\_loader \\
+training\_minutes\_allowance & 75 \\
+calibration\_only & True \\
+\bottomrule
+\end{tabular}

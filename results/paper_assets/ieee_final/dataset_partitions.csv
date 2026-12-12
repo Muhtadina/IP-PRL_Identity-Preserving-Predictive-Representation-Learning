@@ -1,0 +1,5 @@
+dataset,train_images,train_ids,cameras,val_images,val_ids
+DukeMTMC,14935,632,8,1587,70
+Market-1501,11601,676,6,1335,75
+PRCC,16109,135,3,1786,15
+RSTP-ReID,16614,3331,15,1844,370

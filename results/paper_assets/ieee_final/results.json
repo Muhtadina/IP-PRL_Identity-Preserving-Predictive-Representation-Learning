@@ -1,0 +1,364 @@
+{
+  "heldout": [
+    {
+      "model": "A",
+      "benchmark": "CUHK03 detected",
+      "rank1": 0.1314285714,
+      "rank5": 0.2607142857,
+      "rank10": 0.3371428571,
+      "map": 0.133293108
+    },
+    {
+      "model": "A",
+      "benchmark": "CUHK03 labeled",
+      "rank1": 0.1407142857,
+      "rank5": 0.2721428571,
+      "rank10": 0.3521428571,
+      "map": 0.1422093963
+    },
+    {
+      "model": "A",
+      "benchmark": "iLIDS-VID",
+      "rank1": 0.4826666667,
+      "rank5": 0.7606666667,
+      "rank10": 0.852,
+      "map": null
+    },
+    {
+      "model": "B",
+      "benchmark": "CUHK03 detected",
+      "rank1": 0.1542857143,
+      "rank5": 0.2857142857,
+      "rank10": 0.3757142857,
+      "map": 0.1493400428
+    },
+    {
+      "model": "B",
+      "benchmark": "CUHK03 labeled",
+      "rank1": 0.1535714286,
+      "rank5": 0.3007142857,
+      "rank10": 0.3807142857,
+      "map": 0.1565049835
+    },
+    {
+      "model": "B",
+      "benchmark": "iLIDS-VID",
+      "rank1": 0.49,
+      "rank5": 0.7773333333,
+      "rank10": 0.852,
+      "map": null
+    },
+    {
+      "model": "C",
+      "benchmark": "CUHK03 detected",
+      "rank1": 0.1464285714,
+      "rank5": 0.28,
+      "rank10": 0.3692857143,
+      "map": 0.1454342329
+    },
+    {
+      "model": "C",
+      "benchmark": "CUHK03 labeled",
+      "rank1": 0.1435714286,
+      "rank5": 0.2928571429,
+      "rank10": 0.3728571429,
+      "map": 0.1526087789
+    },
+    {
+      "model": "C",
+      "benchmark": "iLIDS-VID",
+      "rank1": 0.4746666667,
+      "rank5": 0.7673333333,
+      "rank10": 0.87,
+      "map": null
+    },
+    {
+      "model": "D",
+      "benchmark": "CUHK03 detected",
+      "rank1": 0.145,
+      "rank5": 0.275,
+      "rank10": 0.3442857143,
+      "map": 0.1499313859
+    },
+    {
+      "model": "D",
+      "benchmark": "CUHK03 labeled",
+      "rank1": 0.1478571429,
+      "rank5": 0.2928571429,
+      "rank10": 0.3735714286,
+      "map": 0.1543254428
+    },
+    {
+      "model": "D",
+      "benchmark": "iLIDS-VID",
+      "rank1": 0.4726666667,
+      "rank5": 0.7753333333,
+      "rank10": 0.8586666667,
+      "map": null
+    }
+  ],
+  "profiles": [
+    {
+      "model": "A",
+      "parameters": 27007206,
+      "trainable_parameters": 25562278,
+      "fp32_mb": 108.028824,
+      "inference_fp32_mb": 98.232576,
+      "batch8_ms": 22.1441400001,
+      "images_per_second": 361.2693922621,
+      "optimization_seconds": 945.9896897,
+      "peak_gpu_mb": 790.976,
+      "reserved_gpu_mb": 987.758592,
+      "best_validation_map": 0.6444469908,
+      "steps": 3100,
+      "checkpoint_mb": 108.339927
+    },
+    {
+      "model": "B",
+      "parameters": 27532518,
+      "trainable_parameters": 26087590,
+      "fp32_mb": 110.130072,
+      "inference_fp32_mb": 98.232576,
+      "batch8_ms": 20.49503,
+      "images_per_second": 390.3385357331,
+      "optimization_seconds": 877.4726243,
+      "peak_gpu_mb": 797.1328,
+      "reserved_gpu_mb": 958.398464,
+      "best_validation_map": 0.6611320402,
+      "steps": 3100,
+      "checkpoint_mb": 110.442311
+    },
+    {
+      "model": "C",
+      "parameters": 27532518,
+      "trainable_parameters": 26087590,
+      "fp32_mb": 110.130072,
+      "inference_fp32_mb": 98.232576,
+      "batch8_ms": 181.8246799998,
+      "images_per_second": 43.9984274963,
+      "optimization_seconds": 5785.5800261,
+      "peak_gpu_mb": 1347.703296,
+      "reserved_gpu_mb": 1423.966208,
+      "best_validation_map": 0.6509948089,
+      "steps": 3100,
+      "checkpoint_mb": 110.442311
+    },
+    {
+      "model": "D",
+      "parameters": 27795048,
+      "trainable_parameters": 26350120,
+      "fp32_mb": 111.180192,
+      "inference_fp32_mb": 98.232576,
+      "batch8_ms": 22.27193,
+      "images_per_second": 359.1965312393,
+      "optimization_seconds": 1341.8371827,
+      "peak_gpu_mb": 801.345024,
+      "reserved_gpu_mb": 962.592768,
+      "best_validation_map": 0.6576404527,
+      "steps": 3100,
+      "checkpoint_mb": 111.493495
+    }
+  ],
+  "development": [
+    {
+      "step": 3100,
+      "dataset": "DukeMTMC",
+      "rank1": 0.8487712665,
+      "rank5": 0.936357908,
+      "rank10": 0.9621928166,
+      "map": 0.730181493,
+      "queries": 1587.0,
+      "model": "A"
+    },
+    {
+      "step": 3100,
+      "dataset": "Market-1501",
+      "rank1": 0.925093633,
+      "rank5": 0.9640449438,
+      "rank10": 0.9805243446,
+      "map": 0.8052254261,
+      "queries": 1335.0,
+      "model": "A"
+    },
+    {
+      "step": 3100,
+      "dataset": "PRCC",
+      "rank1": 0.8241881299,
+      "rank5": 0.8701007839,
+      "rank10": 0.8852183651,
+      "map": 0.6730814946,
+      "queries": 1786.0,
+      "model": "A"
+    },
+    {
+      "step": 3100,
+      "dataset": "RSTP-ReID",
+      "rank1": 0.4951193059,
+      "rank5": 0.7028199566,
+      "rank10": 0.7765726681,
+      "map": 0.3692995494,
+      "queries": 1844.0,
+      "model": "A"
+    },
+    {
+      "step": 3100,
+      "dataset": "macro",
+      "rank1": 0.7732930838,
+      "rank5": 0.8683308981,
+      "rank10": 0.9011270486,
+      "map": 0.6444469908,
+      "queries": null,
+      "model": "A"
+    },
+    {
+      "step": 3100,
+      "dataset": "DukeMTMC",
+      "rank1": 0.8695652174,
+      "rank5": 0.9369880277,
+      "rank10": 0.9615626969,
+      "map": 0.7430632763,
+      "queries": 1587.0,
+      "model": "B"
+    },
+    {
+      "step": 3100,
+      "dataset": "Market-1501",
+      "rank1": 0.938576779,
+      "rank5": 0.9752808989,
+      "rank10": 0.9827715356,
+      "map": 0.8224345389,
+      "queries": 1335.0,
+      "model": "B"
+    },
+    {
+      "step": 3100,
+      "dataset": "PRCC",
+      "rank1": 0.8275475924,
+      "rank5": 0.8729003359,
+      "rank10": 0.8857782755,
+      "map": 0.6926709882,
+      "queries": 1786.0,
+      "model": "B"
+    },
+    {
+      "step": 3100,
+      "dataset": "RSTP-ReID",
+      "rank1": 0.5103036876,
+      "rank5": 0.7245119306,
+      "rank10": 0.8053145336,
+      "map": 0.3863593575,
+      "queries": 1844.0,
+      "model": "B"
+    },
+    {
+      "step": 3100,
+      "dataset": "macro",
+      "rank1": 0.7864983191,
+      "rank5": 0.8774202983,
+      "rank10": 0.9088567604,
+      "map": 0.6611320402,
+      "queries": null,
+      "model": "B"
+    },
+    {
+      "step": 3100,
+      "dataset": "DukeMTMC",
+      "rank1": 0.8588531821,
+      "rank5": 0.943289225,
+      "rank10": 0.9640831758,
+      "map": 0.7429095667,
+      "queries": 1587.0,
+      "model": "C"
+    },
+    {
+      "step": 3100,
+      "dataset": "Market-1501",
+      "rank1": 0.9423220974,
+      "rank5": 0.9737827715,
+      "rank10": 0.9767790262,
+      "map": 0.8228111893,
+      "queries": 1335.0,
+      "model": "C"
+    },
+    {
+      "step": 3100,
+      "dataset": "PRCC",
+      "rank1": 0.8113101904,
+      "rank5": 0.8617021277,
+      "rank10": 0.8801791713,
+      "map": 0.6560335509,
+      "queries": 1786.0,
+      "model": "C"
+    },
+    {
+      "step": 3100,
+      "dataset": "RSTP-ReID",
+      "rank1": 0.5097613883,
+      "rank5": 0.7185466377,
+      "rank10": 0.7885032538,
+      "map": 0.3822249285,
+      "queries": 1844.0,
+      "model": "C"
+    },
+    {
+      "step": 3100,
+      "dataset": "macro",
+      "rank1": 0.7805617145,
+      "rank5": 0.8743301905,
+      "rank10": 0.9023861568,
+      "map": 0.6509948089,
+      "queries": null,
+      "model": "C"
+    },
+    {
+      "step": 3100,
+      "dataset": "DukeMTMC",
+      "rank1": 0.8815374921,
+      "rank5": 0.9495904222,
+      "rank10": 0.965973535,
+      "map": 0.7483108768,
+      "queries": 1587.0,
+      "model": "D"
+    },
+    {
+      "step": 3100,
+      "dataset": "Market-1501",
+      "rank1": 0.9423220974,
+      "rank5": 0.9692883895,
+      "rank10": 0.9752808989,
+      "map": 0.8190690558,
+      "queries": 1335.0,
+      "model": "D"
+    },
+    {
+      "step": 3100,
+      "dataset": "PRCC",
+      "rank1": 0.8437849944,
+      "rank5": 0.8807390817,
+      "rank10": 0.8913773796,
+      "map": 0.6801695678,
+      "queries": 1786.0,
+      "model": "D"
+    },
+    {
+      "step": 3100,
+      "dataset": "RSTP-ReID",
+      "rank1": 0.5086767896,
+      "rank5": 0.7245119306,
+      "rank10": 0.7982646421,
+      "map": 0.3830123102,
+      "queries": 1844.0,
+      "model": "D"
+    },
+    {
+      "step": 3100,
+      "dataset": "macro",
+      "rank1": 0.7940803434,
+      "rank5": 0.881032456,
+      "rank10": 0.9077241139,
+      "map": 0.6576404527,
+      "queries": null,
+      "model": "D"
+    }
+  ]
+}
