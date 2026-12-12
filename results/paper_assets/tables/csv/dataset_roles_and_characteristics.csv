@@ -1,0 +1,8 @@
+dataset,role,modality,detector,scene
+Market-1501,Training + development validation,RGB,Verify original publication,Verify original publication
+DukeMTMC,Training + development validation,RGB,Verify original publication,Verify original publication
+PRCC,Training + development validation,RGB,Verify original publication,Verify original publication
+RSTP-ReID,Training + development validation,RGB,Verify original publication,Verify original publication
+CUHK03,Held-out evaluation,RGB,Verify original publication,Verify original publication
+iLIDS-VID,Held-out evaluation,Tracklets,Verify original publication,Verify original publication
+MEVID,Qualitative application,Raw video,Not annotated locally,See location inventory

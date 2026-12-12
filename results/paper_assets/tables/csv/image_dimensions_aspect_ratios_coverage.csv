@@ -1,0 +1,5 @@
+dataset,train_images,matched,coverage_pct
+DukeMTMC,14935,14935,100.0
+Market-1501,11601,11601,100.0
+PRCC,16109,16109,100.0
+RSTP-ReID,16614,16614,100.0

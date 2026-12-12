@@ -1,0 +1,7 @@
+variant,protocol,split,images,identities,camera_views
+detected,new,gallery,5332,700,10
+detected,new,query,1400,700,10
+detected,new,train,7365,767,10
+labeled,new,gallery,5328,700,10
+labeled,new,query,1400,700,10
+labeled,new,train,7368,767,10
