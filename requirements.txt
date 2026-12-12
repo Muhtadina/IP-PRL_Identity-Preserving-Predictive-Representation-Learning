@@ -1,0 +1,47 @@
+
+# IP-PRL: Identity-Preserving Predictive Representation Learning
+# Python 3.11
+# Development environment: Windows, NVIDIA GPU, CUDA 13.0
+
+# Deep Learning Framework
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1+cu130
+torchvision==0.29.1+cu130
+
+# Numerical Computing and Data Processing
+numpy==2.4.6
+pandas==3.1.2
+scipy==1.17.1
+
+# Machine Learning and Evaluation
+scikit-learn==1.9.1
+
+# Image and Video Processing
+pillow==13.0.0
+opencv-python==5.1.0.95
+
+# Object Detection and Video Application
+ultralytics==8.4.233
+ultralytics-thop==2.2.5
+
+# Data Visualization
+matplotlib==3.11.2
+
+# Progress Monitoring
+tqdm==4.70.1
+
+# System and GPU Monitoring
+psutil==7.2.2
+nvidia-ml-py==13.620.70
+
+# Configuration and Utilities
+PyYAML==6.0.4
+requests==2.34.2
+joblib==1.6.0
+
+# Jupyter Notebook Environment
+jupyter==1.1.1
+jupyterlab==4.6.7
+notebook==7.6.6
+ipykernel==7.4.0
+ipywidgets==8.1.9
