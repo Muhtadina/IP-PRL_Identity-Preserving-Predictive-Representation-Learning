@@ -1,0 +1,86 @@
+CSE 465 — DATASET INVENTORY AUDIT
+=================================================================
+Generated: 2026-12-09T02:27:11
+Project directory: E:\CSE_465_PROJECT
+Python version: 3.11.0
+
+Market-1501 (image)
+--------------------------------------------------
+Path: E:\CSE_465_PROJECT\datasets\IMG_SET\Market-1501
+Status: FOUND
+Immediate subfolders: 5
+All files: 68,036
+Image files: 61,295
+Video files: 0
+Image extensions: {'.jpg': 61295}
+Video extensions: {}
+
+CUHK03 (image)
+--------------------------------------------------
+Path: E:\CSE_465_PROJECT\datasets\IMG_SET\CUHK03
+Status: FOUND
+Immediate subfolders: 1
+All files: 28,202
+Image files: 28,193
+Video files: 0
+Image extensions: {'.png': 28193}
+Video extensions: {}
+
+PRCC (image)
+--------------------------------------------------
+Path: E:\CSE_465_PROJECT\datasets\IMG_SET\PRCC
+Status: FOUND
+Immediate subfolders: 2
+All files: 67,396
+Image files: 67,396
+Video files: 0
+Image extensions: {'.jpg': 67396}
+Video extensions: {}
+
+DukeMTMC (image)
+--------------------------------------------------
+Path: E:\CSE_465_PROJECT\datasets\IMG_SET\DukeMTMC
+Status: FOUND
+Immediate subfolders: 3
+All files: 36,411
+Image files: 36,411
+Video files: 0
+Image extensions: {'.jpg': 36411}
+Video extensions: {}
+
+RSTP-ReID (image)
+--------------------------------------------------
+Path: E:\CSE_465_PROJECT\datasets\IMG_SET\RSTPReid
+Status: FOUND
+Immediate subfolders: 2
+All files: 20,509
+Image files: 20,505
+Video files: 0
+Image extensions: {'.jpg': 20505}
+Video extensions: {}
+
+iLIDS-VID (image)
+--------------------------------------------------
+Path: E:\CSE_465_PROJECT\datasets\IMG_SET\iLIDS-VID
+Status: FOUND
+Immediate subfolders: 2
+All files: 43,062
+Image files: 43,059
+Video files: 0
+Image extensions: {'.png': 43059}
+Video extensions: {}
+
+MEVID (video)
+--------------------------------------------------
+Path: E:\CSE_465_PROJECT\datasets\AVI_SET\MEVID
+Status: FOUND
+Immediate subfolders: 0
+All files: 100
+Image files: 0
+Video files: 100
+Image extensions: {}
+Video extensions: {'.avi': 100}
+
+WARNINGS
+--------------------------------------------------
+No missing or empty dataset directories detected.

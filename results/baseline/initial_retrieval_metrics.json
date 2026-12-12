@@ -1,0 +1,13 @@
+{
+    "model": "ImageNet-pretrained ResNet50",
+    "stage": "initial_untrained_retrieval",
+    "dataset": "Market-1501",
+    "evaluation_split": "identity-disjoint development validation",
+    "num_queries": 76,
+    "num_gallery_images": 1146,
+    "Rank-1": 0.2763157784938812,
+    "Rank-5": 0.4736842215061188,
+    "Rank-10": 0.5526315569877625,
+    "mAP": 0.12143359813927272,
+    "timestamp": "2026-12-10T03:43:13.001115"
+}

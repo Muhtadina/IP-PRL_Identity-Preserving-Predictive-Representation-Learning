@@ -1,0 +1,3 @@
+pair_type,count,mean_cosine_similarity,std_cosine_similarity,median_cosine_similarity
+same_identity,1146,0.7714101,0.09004475,0.7884109
+different_identity,85950,0.28226584,0.11390985,0.25989687

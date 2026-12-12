@@ -1,0 +1,4 @@
+dataset,parsed_images,candidate_identities,candidate_cameras,min_pid,max_pid,min_camera,max_camera
+DukeMTMC,36411,1812,8,1,7140,1,8
+Market-1501,61295,1503,6,-1,1501,1,6
+RSTP-ReID,20505,4101,15,0,4100,1,15

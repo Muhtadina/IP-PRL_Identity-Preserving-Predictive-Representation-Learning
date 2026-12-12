@@ -1,0 +1,11 @@
+{
+  "random_state": 42,
+  "n_components": 2,
+  "perplexity": 20,
+  "init": "pca",
+  "learning_rate": "auto",
+  "max_identities": 20,
+  "max_images_per_identity": 12,
+  "actual_sample_count": 240,
+  "actual_identity_count": 20
+}

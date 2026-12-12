@@ -1,0 +1,8 @@
+CSE 465 — EDA SUMMARY\n=======================================================\nImages inventoried: 256,859\nMEVID videos inventoried: 100\n\n    dataset        modality  image_count  total_size_gb  median_file_size_kb
+     CUHK03 RGB_or_original        28193       1.141012            42.635742
+   DukeMTMC RGB_or_original        36411       0.136085             3.762695
+Market-1501 RGB_or_original        61295       0.134112             2.317383
+       PRCC             RGB        33698       0.147481             4.205078
+       PRCC          Sketch        33698       0.133715             3.774414
+  RSTP-ReID RGB_or_original        20505       0.468537            14.416016
+  iLIDS-VID RGB_or_original        43059       0.601843            14.722656\n

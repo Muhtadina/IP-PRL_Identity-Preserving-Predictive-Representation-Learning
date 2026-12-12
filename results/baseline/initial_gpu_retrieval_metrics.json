@@ -1,0 +1,11 @@
+{
+    "stage": "initial_untrained_imagenet_resnet50_gpu",
+    "evaluation_split": "same identity-disjoint development validation",
+    "num_queries": 76,
+    "num_gallery_images": 1146,
+    "Rank-1": 0.2631579041481018,
+    "Rank-5": 0.5394737124443054,
+    "Rank-10": 0.5921052694320679,
+    "mAP": 0.11809756090488817,
+    "timestamp": "2026-12-10T10:24:37.650059"
+}

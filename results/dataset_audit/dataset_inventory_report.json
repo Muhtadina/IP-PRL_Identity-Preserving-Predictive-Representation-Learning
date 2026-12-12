@@ -1,0 +1,107 @@
+{
+    "project": "CSE 465 \u2014 Person Re-Identification / IP-PRL",
+    "generated_at": "2026-12-09T02:27:11",
+    "project_directory": "E:\\CSE_465_PROJECT",
+    "python_version": "3.11.0",
+    "datasets": [
+        {
+            "dataset": "Market-1501",
+            "dataset_type": "image",
+            "path": "E:\\CSE_465_PROJECT\\datasets\\IMG_SET\\Market-1501",
+            "status": "FOUND",
+            "immediate_subfolders": 5,
+            "all_files": 68036,
+            "image_files": 61295,
+            "video_files": 0,
+            "image_extensions": {
+                ".jpg": 61295
+            },
+            "video_extensions": {}
+        },
+        {
+            "dataset": "CUHK03",
+            "dataset_type": "image",
+            "path": "E:\\CSE_465_PROJECT\\datasets\\IMG_SET\\CUHK03",
+            "status": "FOUND",
+            "immediate_subfolders": 1,
+            "all_files": 28202,
+            "image_files": 28193,
+            "video_files": 0,
+            "image_extensions": {
+                ".png": 28193
+            },
+            "video_extensions": {}
+        },
+        {
+            "dataset": "PRCC",
+            "dataset_type": "image",
+            "path": "E:\\CSE_465_PROJECT\\datasets\\IMG_SET\\PRCC",
+            "status": "FOUND",
+            "immediate_subfolders": 2,
+            "all_files": 67396,
+            "image_files": 67396,
+            "video_files": 0,
+            "image_extensions": {
+                ".jpg": 67396
+            },
+            "video_extensions": {}
+        },
+        {
+            "dataset": "DukeMTMC",
+            "dataset_type": "image",
+            "path": "E:\\CSE_465_PROJECT\\datasets\\IMG_SET\\DukeMTMC",
+            "status": "FOUND",
+            "immediate_subfolders": 3,
+            "all_files": 36411,
+            "image_files": 36411,
+            "video_files": 0,
+            "image_extensions": {
+                ".jpg": 36411
+            },
+            "video_extensions": {}
+        },
+        {
+            "dataset": "RSTP-ReID",
+            "dataset_type": "image",
+            "path": "E:\\CSE_465_PROJECT\\datasets\\IMG_SET\\RSTPReid",
+            "status": "FOUND",
+            "immediate_subfolders": 2,
+            "all_files": 20509,
+            "image_files": 20505,
+            "video_files": 0,
+            "image_extensions": {
+                ".jpg": 20505
+            },
+            "video_extensions": {}
+        },
+        {
+            "dataset": "iLIDS-VID",
+            "dataset_type": "image",
+            "path": "E:\\CSE_465_PROJECT\\datasets\\IMG_SET\\iLIDS-VID",
+            "status": "FOUND",
+            "immediate_subfolders": 2,
+            "all_files": 43062,
+            "image_files": 43059,
+            "video_files": 0,
+            "image_extensions": {
+                ".png": 43059
+            },
+            "video_extensions": {}
+        },
+        {
+            "dataset": "MEVID",
+            "dataset_type": "video",
+            "path": "E:\\CSE_465_PROJECT\\datasets\\AVI_SET\\MEVID",
+            "status": "FOUND",
+            "immediate_subfolders": 0,
+            "all_files": 100,
+            "image_files": 0,
+            "video_files": 100,
+            "image_extensions": {},
+            "video_extensions": {
+                ".avi": 100
+            }
+        }
+    ],
+    "warnings": []
+}

@@ -1,0 +1,125 @@
+{
+  "project_root": "E:\\CSE_465_PROJECT",
+  "image_inventory_count": 256859,
+  "dataset_modality_counts": [
+    {
+      "dataset": "CUHK03",
+      "modality": "RGB_or_original",
+      "image_count": 28193,
+      "total_size_gb": 1.141012149862945,
+      "median_file_size_kb": 42.6357421875
+    },
+    {
+      "dataset": "DukeMTMC",
+      "modality": "RGB_or_original",
+      "image_count": 36411,
+      "total_size_gb": 0.13608519360423088,
+      "median_file_size_kb": 3.7626953125
+    },
+    {
+      "dataset": "Market-1501",
+      "modality": "RGB_or_original",
+      "image_count": 61295,
+      "total_size_gb": 0.13411153107881546,
+      "median_file_size_kb": 2.3173828125
+    },
+    {
+      "dataset": "PRCC",
+      "modality": "RGB",
+      "image_count": 33698,
+      "total_size_gb": 0.14748068060725927,
+      "median_file_size_kb": 4.205078125
+    },
+    {
+      "dataset": "PRCC",
+      "modality": "Sketch",
+      "image_count": 33698,
+      "total_size_gb": 0.13371457532048225,
+      "median_file_size_kb": 3.7744140625
+    },
+    {
+      "dataset": "RSTP-ReID",
+      "modality": "RGB_or_original",
+      "image_count": 20505,
+      "total_size_gb": 0.46853722259402275,
+      "median_file_size_kb": 14.416015625
+    },
+    {
+      "dataset": "iLIDS-VID",
+      "modality": "RGB_or_original",
+      "image_count": 43059,
+      "total_size_gb": 0.601843380369246,
+      "median_file_size_kb": 14.72265625
+    }
+  ],
+  "filename_parse_summary": [
+    {
+      "dataset": "DukeMTMC",
+      "parsed_images": 36411,
+      "candidate_identities": 1812,
+      "candidate_cameras": 8,
+      "min_pid": 1,
+      "max_pid": 7140,
+      "min_camera": 1,
+      "max_camera": 8
+    },
+    {
+      "dataset": "Market-1501",
+      "parsed_images": 61295,
+      "candidate_identities": 1503,
+      "candidate_cameras": 6,
+      "min_pid": -1,
+      "max_pid": 1501,
+      "min_camera": 1,
+      "max_camera": 6
+    },
+    {
+      "dataset": "RSTP-ReID",
+      "parsed_images": 20505,
+      "candidate_identities": 4101,
+      "candidate_cameras": 15,
+      "min_pid": 0,
+      "max_pid": 4100,
+      "min_camera": 1,
+      "max_camera": 15
+    }
+  ],
+  "identity_distribution_summary": [
+    {
+      "dataset": "DukeMTMC",
+      "identity_count": 1812,
+      "mean": 20.094370860927153,
+      "median": 18.0,
+      "min": 2,
+      "max": 426,
+      "std": 24.047886868261482
+    },
+    {
+      "dataset": "Market-1501",
+      "identity_count": 1501,
+      "mean": 36.42771485676216,
+      "median": 33.0,
+      "min": 4,
+      "max": 136,
+      "std": 20.42615002167497
+    },
+    {
+      "dataset": "RSTP-ReID",
+      "identity_count": 4101,
+      "mean": 5.0,
+      "median": 5.0,
+      "min": 5,
+      "max": 5,
+      "std": 0.0
+    }
+  ],
+  "mevid_video_count": 100,
+  "notes": [
+    "Filename-derived IDs/cameras are candidate metadata.",
+    "Market-1501 special labels -1 and 0 are excluded from ordinary identity counts.",
+    "PRCC RGB and Sketch are kept separate.",
+    "Undocumented folder labels are not assigned semantic meanings.",
+    "No source data was modified.",
+    "MEVID temporal analysis belongs in Notebook 06."
+  ]
+}

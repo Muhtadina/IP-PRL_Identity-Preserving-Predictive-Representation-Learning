@@ -1,0 +1,3 @@
+split,count,mean_norm,std_norm,min_norm,max_norm
+query,76,24.850527,2.6119,18.21151,30.193338
+gallery,1146,25.163193,2.4312742,17.499517,32.518726

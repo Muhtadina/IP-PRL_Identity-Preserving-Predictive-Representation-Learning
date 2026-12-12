@@ -1,0 +1,14 @@
+{
+    "model": "ResNet50 ReID baseline",
+    "checkpoint_epoch": 18,
+    "dataset": "Market-1501",
+    "evaluation_split": "identity-disjoint development validation",
+    "num_queries": 76,
+    "num_gallery_images": 1146,
+    "Rank-1": 0.9605262875556946,
+    "Rank-5": 1.0,
+    "Rank-10": 1.0,
+    "mAP": 0.8845556250793499,
+    "checkpoint": "E:\\CSE_465_PROJECT\\checkpoints\\baseline\\resnet50_gpu_best_checkpoint.pth",
+    "timestamp": "2026-12-10T12:55:12.880594"
+}

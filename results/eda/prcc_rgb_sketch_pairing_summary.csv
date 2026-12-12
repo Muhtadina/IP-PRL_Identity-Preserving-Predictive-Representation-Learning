@@ -1,0 +1,6 @@
+split,identities,rgb_images,sketch_images,matching_identities,mismatched_identities
+Test A,71,3384,3384,71,0
+Test B,71,3873,3873,71,0
+Test C,71,3543,3543,71,0
+Train,150,17896,17896,150,0
+Validation,150,5002,5002,150,0
