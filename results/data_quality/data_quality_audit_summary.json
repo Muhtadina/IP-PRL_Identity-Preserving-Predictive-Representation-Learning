@@ -1,0 +1,18 @@
+{
+    "audit_name": "Data Quality Audit",
+    "created_at": "2026-12-09T08:58:08",
+    "image_files_discovered": 256859,
+    "dimension_read_failures": 0,
+    "sample_cap_per_dataset_modality": 1000,
+    "visual_sample_count": 7000,
+    "successful_visual_metrics": 7000,
+    "visual_metric_failures": 0,
+    "sampled_images_flagged_for_review": 4,
+    "notes": [
+        "Visual metrics are calculated on a deterministic sample.",
+        "PRCC RGB and Sketch are analyzed separately.",
+        "Laplacian variance is a sharpness proxy, not a definitive blur classifier.",
+        "No source dataset files were modified.",
+        "MEVID temporal/video analysis belongs in Notebook 06."
+    ]
+}

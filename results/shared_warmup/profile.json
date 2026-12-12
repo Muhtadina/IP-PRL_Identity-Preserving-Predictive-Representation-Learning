@@ -1,0 +1,14 @@
+{
+  "parameters": 27007206,
+  "trainable_parameters": 25562278,
+  "fp32_mb": 108.028824,
+  "inference_fp32_mb": 98.232576,
+  "batch8_ms": 12.555729999985488,
+  "images_per_second": 637.1592890265438,
+  "optimization_seconds": 684.3688092000011,
+  "peak_gpu_mb": 788.694528,
+  "reserved_gpu_mb": 945.815552,
+  "best_validation_map": null,
+  "steps": 1500,
+  "checkpoint_mb": 108.339863
+}

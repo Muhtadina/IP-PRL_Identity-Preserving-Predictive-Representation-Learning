@@ -1,0 +1,26 @@
+{
+    "audit_name": "Data Integrity Audit",
+    "created_at": "2026-12-09T08:30:14",
+    "project_root": "E:\\CSE_465_PROJECT",
+    "datasets_audited": [
+        "Market-1501",
+        "CUHK03",
+        "PRCC",
+        "DukeMTMC",
+        "RSTP-ReID",
+        "iLIDS-VID"
+    ],
+    "mevid_excluded_note": "MEVID video integrity is audited separately in Notebook 06.",
+    "total_images_inventoried": 256859,
+    "total_images_decoded": 256859,
+    "total_decode_failures": 0,
+    "total_issue_rows": 0,
+    "sha256_enabled": true,
+    "total_files_hashed": 256859,
+    "files_in_within_dataset_duplicate_groups": 10327,
+    "files_in_all_collection_duplicate_groups": 10327,
+    "expected_manifest_comparison_configured": false,
+    "missing_expected_files": null,
+    "missing_dataset_roots": 0,
+    "missing_required_directories": 1
+}

@@ -1,3 +1,3 @@
-pair_type,count,mean_cosine_similarity,std_cosine_similarity,median_cosine_similarity
-same_identity,1146,0.7714101,0.09004475,0.7884109
-different_identity,85950,0.28226584,0.11390985,0.25989687
+version https://git-lfs.github.com/spec/v1
+oid sha256:1f6e6fec46c8650e865a56310836388d3e836e3995708ca184a017ee0d3a4efe
+size 197

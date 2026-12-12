@@ -1,7 +1,3 @@
-variant,protocol,split,images,identities,camera_views
-detected,new,gallery,5332,700,10
-detected,new,query,1400,700,10
-detected,new,train,7365,767,10
-labeled,new,gallery,5328,700,10
-labeled,new,query,1400,700,10
-labeled,new,train,7368,767,10
+version https://git-lfs.github.com/spec/v1
+oid sha256:b3c07ad0a863d60c8bbf7b7ef52f8eb65499bf52626325b2d7fa0af3a3b441f1
+size 248

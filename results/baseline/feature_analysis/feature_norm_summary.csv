@@ -1,3 +1,3 @@
-split,count,mean_norm,std_norm,min_norm,max_norm
-query,76,24.850527,2.6119,18.21151,30.193338
-gallery,1146,25.163193,2.4312742,17.499517,32.518726
+version https://git-lfs.github.com/spec/v1
+oid sha256:ebb7b1736c0e959fbac9880557ebc9b751d668893a8a5651c2cf594b3504d4e5
+size 150

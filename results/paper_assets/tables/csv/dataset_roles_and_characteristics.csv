@@ -1,8 +1,3 @@
-dataset,role,modality,detector,scene
-Market-1501,Training + development validation,RGB,Verify original publication,Verify original publication
-DukeMTMC,Training + development validation,RGB,Verify original publication,Verify original publication
-PRCC,Training + development validation,RGB,Verify original publication,Verify original publication
-RSTP-ReID,Training + development validation,RGB,Verify original publication,Verify original publication
-CUHK03,Held-out evaluation,RGB,Verify original publication,Verify original publication
-iLIDS-VID,Held-out evaluation,Tracklets,Verify original publication,Verify original publication
-MEVID,Qualitative application,Raw video,Not annotated locally,See location inventory
+version https://git-lfs.github.com/spec/v1
+oid sha256:ca600472e0fdbcc23c6cbd57b73ceb4d736398cfdaa7cf13be2b652dfb32c4b4
+size 725

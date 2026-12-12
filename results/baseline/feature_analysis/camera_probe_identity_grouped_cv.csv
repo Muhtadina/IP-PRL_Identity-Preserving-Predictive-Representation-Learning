@@ -1,6 +1,3 @@
-fold,balanced_accuracy,train_identity_count,test_identity_count,train_camera_classes,test_camera_classes
-1,0.5687409222948439,61,15,6,6
-2,0.6153533603363827,60,16,6,6
-3,0.5288620830865666,61,15,6,6
-4,0.5784963800963541,61,15,6,6
-5,0.6192434022675131,61,15,6,6
+version https://git-lfs.github.com/spec/v1
+oid sha256:188a37b409bbdfef2a0446f3eea351d83ae1086d56640052da4b613b21d8a864
+size 266

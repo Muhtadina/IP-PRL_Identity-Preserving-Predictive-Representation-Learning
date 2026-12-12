@@ -1,0 +1,35 @@
+{
+  "kind": "A",
+  "steps": 1500,
+  "chunk": 500,
+  "val_interval": 0,
+  "config": {
+    "seed": 42,
+    "lr": 0.0003,
+    "epochs": 2,
+    "steps_per_epoch": 1550,
+    "freeze_early": true,
+    "weights": {
+      "id": 1.0,
+      "triplet": 1.0,
+      "pred": 0.5,
+      "sigreg": 0.1,
+      "orth": 0.1,
+      "app": 0.2,
+      "variance": 0.1
+    },
+    "batch_size": 32,
+    "p": 16,
+    "k": 2,
+    "warmup_steps": 1500,
+    "additional_steps_per_model": 3100,
+    "sampler": "calibrated_data.calibrated_loader",
+    "training_minutes_allowance": 75,
+    "calibration_only": true
+  },
+  "manifest_hash": {
+    "train.csv": "0d6663dd0e4fee7ec72ecf03b37b36d2584d8dcad805b0fab3db66f5cc0e9685",
+    "validation.csv": "5c2c4f24b766aaea75b056f639a77c694e9ebcb8aa847d69ba3a620edd6182c8"
+  },
+  "initial_hash": null
+}

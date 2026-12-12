@@ -1,0 +1,9 @@
+{
+    "target_height": 256,
+    "target_width": 128,
+    "preserve_aspect_ratio": true,
+    "video_frame_interval_seconds": 1,
+    "video_target_fps": 1,
+    "modify_original_datasets": false,
+    "saved_at": "2026-12-09T11:20:30.934212"
+}

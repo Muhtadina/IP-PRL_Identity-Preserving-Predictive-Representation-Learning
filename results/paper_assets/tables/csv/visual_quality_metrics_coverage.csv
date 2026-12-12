@@ -1,5 +1,3 @@
-dataset,train_images,matched,coverage_pct
-DukeMTMC,14935,404,2.7050552393706058
-Market-1501,11601,186,1.6033100594776313
-PRCC,16109,467,2.899000558693898
-RSTP-ReID,16614,796,4.791140002407608
+version https://git-lfs.github.com/spec/v1
+oid sha256:83ab2d24544bb5c4b2a8186282ce7072b62806fdfeb238f68ade860a5bdff3a5
+size 197

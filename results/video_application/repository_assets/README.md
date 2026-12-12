@@ -1,0 +1,2 @@
+# MEVID offline demonstration
+Four short benchmark segments, YOLOv8n person detection (confidence 0.35, image size 640), approximately 5 FPS. Models A–D use their best development checkpoints and original preprocessing. Tables describe detected crops and aggregate embedding statistics. No person-level ground truth, identity matching or tracking is used. Detection confidence is not accuracy. Encoder throughput excludes decoding and preprocessing. Do not publish local crops or footage without appropriate authorization; only aggregate assets are intended for the repository.

@@ -1,6 +1,3 @@
-sample_position,attempted,successful,failed
-0.0,100,100,0
-0.25,100,100,0
-0.5,100,100,0
-0.75,100,100,0
-0.99,100,100,0
+version https://git-lfs.github.com/spec/v1
+oid sha256:14bda463a6799b42195c68e2857e4abfb0b27e32bf3c1f6ec7bc44fd661c97a9
+size 123

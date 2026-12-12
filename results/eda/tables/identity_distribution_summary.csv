@@ -1,4 +1,3 @@
-dataset,identity_count,mean,median,min,max,std
-DukeMTMC,1812,20.094370860927153,18.0,2,426,24.047886868261482
-Market-1501,1501,36.42771485676216,33.0,4,136,20.42615002167497
-RSTP-ReID,4101,5.0,5.0,5,5,0.0
+version https://git-lfs.github.com/spec/v1
+oid sha256:56cb54a6c1d93130397a2b6d5d0401da57f7e11f34577914d917658dcd47c65c
+size 209

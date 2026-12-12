@@ -1,8 +1,3 @@
-﻿dataset,dataset_type,path,status,immediate_subfolders,all_files,image_files,video_files
-Market-1501,image,E:\CSE_465_PROJECT\datasets\IMG_SET\Market-1501,FOUND,5,68036,61295,0
-CUHK03,image,E:\CSE_465_PROJECT\datasets\IMG_SET\CUHK03,FOUND,1,28202,28193,0
-PRCC,image,E:\CSE_465_PROJECT\datasets\IMG_SET\PRCC,FOUND,2,67396,67396,0
-DukeMTMC,image,E:\CSE_465_PROJECT\datasets\IMG_SET\DukeMTMC,FOUND,3,36411,36411,0
-RSTP-ReID,image,E:\CSE_465_PROJECT\datasets\IMG_SET\RSTPReid,FOUND,2,20509,20505,0
-iLIDS-VID,image,E:\CSE_465_PROJECT\datasets\IMG_SET\iLIDS-VID,FOUND,2,43062,43059,0
-MEVID,video,E:\CSE_465_PROJECT\datasets\AVI_SET\MEVID,FOUND,0,100,0,100
+version https://git-lfs.github.com/spec/v1
+oid sha256:775ef37f6fc22a36f1574d4c414abf36ad544c4134e83bd2e5945675da60440e
+size 660
